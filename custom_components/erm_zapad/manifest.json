@@ -7,6 +7,6 @@
   "documentation": "https://github.com/bsmiho/ha-ermzapad-outages",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/bsmiho/ha-ermzapad-outages/issues",
-  "requirements": [],
-  "version": "1.0.1"
+  "requirements": ["pypdf>=4.0.0"],
+  "version": "1.1.0"
 }
